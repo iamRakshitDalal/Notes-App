@@ -14,7 +14,7 @@ import java.util.Map;
 @Component
 public class JwtUtil {
 
-    private String secretKey ="";
+    private String secretKey =" ";
 
     private SecretKey getSigninKey(){
         return Keys.hmacShaKeyFor(secretKey.getBytes());
